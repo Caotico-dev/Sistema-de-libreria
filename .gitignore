@@ -1,0 +1,207 @@
+# Archivos y carpetas de Visual Studio
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.filters
+.DS_Store
+
+# Carpetas de compilación
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Archivos compilados
+*.exe
+*.dll
+*.dylib
+*.so
+*.o
+*.a
+*.lib
+*.pdb
+*.exp
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+.nuget/NuGet.Config
+nuget.idcache
+
+# Base de datos
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# Archivos de Entity Framework
+*.edmx
+*.edmx.diagram
+
+# Archivos de configuración local
+appsettings.local.json
+appsettings.development.json
+appsettings.production.json
+config.local.json
+secrets.json
+
+# Archivos de usuario
+*.DotSettings.user
+StyleCop.Cache
+.editorconfig.local
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.cache
+
+# Análisis de código
+.fxcop*
+.gdn/
+.sonarqube/
+
+# BDD
+[Bb]in/
+[Oo]bj/
+
+# Resharper
+.resharper
+.resharper.user
+_ReSharper*/
+*.CopyLocal.xml
+
+# Rider IDE
+.idea/
+.idea_modules/
+*.sln.iml
+out/
+.idea/
+*.suo
+
+# OS específico
+Thumbs.db
+Desktop.ini
+.Thumbs.db
+ehthumbs.db
+
+# Logs
+logs/
+*.log
+*.logs
+app*.log
+
+# IDE Files
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+.vscode/.history/
+
+# Rider
+.idea/
+*.sln.iml
+Local.xml
+
+# Test Results
+TestResults/
+*.trx
+*.coverage
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Coverage
+coverage/
+opencover/
+
+# AppSettings
+appsettings.*.json
+
+# Build Artifacts
+artifacts/
+publish/
+
+# Node (si se usa)
+node_modules/
+.npm
+
+# Python (si se usa)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Documentación generada
+docs/_build/
+site/
+
+# Archivos de instalador
+*.msi
+*.msix
+*.msapp
+
+# Certificados
+*.pfx
+*.cer
+*.key
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE específico
+*.swp
+*.swo
+*~
+.*.swp
+
+# Plugins
+plugins/
+pluginsCache/
+
+# MAC
+.DS_Store
+.AppleDouble
+.LSOverride
+*.DS_Store
+
+# Ejecutables compilados
+bin/
+Debug/
+Release/
+
+# NuGet Package Lock
+packages.lock.json
+
+# Yarn
+yarn-error.log
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
